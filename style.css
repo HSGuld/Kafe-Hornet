@@ -1,0 +1,53 @@
+/*
+background-color: #fbf7f2;
+text-color: #2b2118;
+accent (knappar, länkar, priser): #b5502b;
+accent mörk (hover): #8f3e20;
+grön (etikett, bekräftelse): #5e7f5a;
+ljus ruta: #f1e8dc;
+kort: vit, 1px ram #e6dccf, hörnradie 12px;
+fel: #c0392b;
+rubriker: Georgia, serif;
+brödtext: system-ui, Helvetica, Arial, 18px, 1.6;
+max innehållsbredd: 1100px, centrerad, 24px marginal i sidled;
+knapp: accentfärg, vit text, 12px, 24px padding, hörnradie 8px;
+brytpunkt mobil: under 700px;
+*/
+
+/* Kafé Hörnet: färger och typsnitt*/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Helvetica, Arial;
+  line-height: 1.6;
+  color: #2b2118;
+  background-color: #fbf7f2;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  color: #2b2118;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+a {
+  font-weight: bold;
+  color: #b5502b;
+}
+
+a:hover {
+  color: #8f3e20;
+  text-decoration: none;
+}
