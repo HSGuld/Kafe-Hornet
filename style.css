@@ -27,6 +27,27 @@ body {
   background-color: #fbf7f2;
 }
 
+main {
+  max-width: 40rem;
+  margin: 32px auto;
+  padding: 12px 24px;
+  background-color: #f1e8dc;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.hero {
+  margin: 32px 0;
+  padding: 12px 24px;
+  background-color: #fbf7f2;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+}
+
 h1,
 h2 {
   font-family: Georgia, serif;
@@ -35,6 +56,8 @@ h2 {
 }
 
 h1 {
+  margin-top: 0;
+  text-align: center;
   font-size: 2.5rem;
 }
 
@@ -42,12 +65,131 @@ h2 {
   font-size: 1.5rem;
 }
 
-a {
+nav ul {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  margin-right: 16px;
   font-weight: bold;
+  text-decoration: none;
   color: #b5502b;
 }
 
-a:hover {
+nav a:hover {
+  text-decoration: underline;
   color: #8f3e20;
+}
+
+.card-row {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  margin-bottom: 18px;
+  padding: 12px 24px;
+  background-color: #fbf7f2;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  color: #2b2118;
+  background-color: #e6dccf;
+}
+
+footer {
+  display: flex;
+  gap: 24px;
+  padding: 12px 24px;
+  color: #2b2118;
+  background-color: #f1e8dc;
+}
+
+footer div {
+  flex: 1;
+}
+
+@media (min-width: 700px) {
+  header,
+  .card-row,
+  footer {
+    flex-direction: row;
+  }
+}
+
+header,
+main,
+footer {
+  max-width: 48rem;
+  margin: 32px auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
   text-decoration: none;
+  background-color: #b5502b;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background-color: #8f3e20;
+}
+
+label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 24px;
+  font-family: system-ui, Helvetica, sans-serif;
+  font-size: 1rem;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+}
+
+form {
+  max-width: 50rem;
+  padding: 12px 24px;
+  background-color: #fbf7f2;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+@media (min-width: 700px) {
+  .field-pair {
+    display: flex;
+    gap: 24px;
+  }
+
+  .field-pair p {
+    flex: 1;
+  }
 }

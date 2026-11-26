@@ -2,6 +2,7 @@
 <html lang="sv">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kafé Hörnet</title>
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -36,14 +37,16 @@
           <label for="e-post">E-post</label>
           <input type="text" id="e-post" required />
         </p>
-        <p>
-          <label for="date">Datum</label>
-          <input type="date" id="date" required />
-        </p>
-        <p>
-          <label for="time">Tid</label>
-          <input type="time" id="time" required />
-        </p>
+        <div class="field-pair">
+          <p>
+            <label for="date">Datum</label>
+            <input type="date" id="date" required />
+          </p>
+          <p>
+            <label for="time">Tid</label>
+            <input type="time" id="time" required />
+          </p>
+        </div>
         <p>
           <label for="number">Antal personer</label>
           <input type="number" id="number" required />
@@ -52,7 +55,7 @@
           <label for="message">Meddelande (frivilligt)</label>
           <input type="text" id="message" />
         </p>
-        <button>Boka</button>
+        <button class="button">Boka</button>
       </form>
       <h2>Bra att veta</h2>
       <ul>
