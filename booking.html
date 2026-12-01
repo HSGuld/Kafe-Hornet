@@ -7,18 +7,11 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <header>
+    <p class="site-name">Kafé Hörnet</p>
     <nav>
-      <ul>
-        <li>
-          <a href="index.html">Start</a>
-        </li>
-        <li>
-          <a href="menu.html">Meny</a>
-        </li>
-        <li>
-          <a href="booking.html">Boka bord</a>
-        </li>
-      </ul>
+      <a href="index.html">Start</a>
+      <a href="menu.html">Meny</a>
+      <a href="booking.html">Boka bord</a>
     </nav>
   </header>
   <body>
@@ -52,25 +45,29 @@
           <input type="number" id="number" required />
         </p>
         <p>
-          <label for="message">Meddelande (frivilligt)</label>
-          <input type="text" id="message" />
+          <label for="description">Meddelande (frivilligt)</label>
+          <textarea id="description"></textarea>
         </p>
         <button class="button">Boka</button>
       </form>
       <h2>Bra att veta</h2>
-      <ul>
-        <li>Bordet hålls i 15 minuter efter bokad tid.</li>
-        <li>Vi har barnstolar och plats för barnvagnen.</li>
-        <li>Hundar är välkomna på uteserveringen.</li>
-      </ul>
+      <button class="info-button">Bra att veta</button>
+      <div class="info-text hidden">
+        <ul>
+          <li>Bordet hålls i 15 minuter efter bokad tid.</li>
+          <li>Vi har barnstolar och plats för barnvagnen.</li>
+          <li>Hundar är välkomna på uteserveringen.</li>
+        </ul>
+      </div>
     </main>
+    <footer>
+      <p>Kafé Hörnet - Hörngatan 12, 118 65 Stockholm</p>
+      <h2>Öppettider</h2>
+      <p>Måndag-fredag 07:30-18:00</p>
+      <p>Lördag-söndag 09:00-17:00</p>
+      <p>Kontakt: hej@kafehornet.example • 08-123 456 78</p>
+      <p>© Kafé Hörnet</p>
+    </footer>
+    <script src="script.js"></script>
   </body>
-  <footer>
-    <p>Kafé Hörnet - Hörngatan 12, 118 65 Stockholm</p>
-    <h2>Öppettider</h2>
-    <p>Måndag-fredag 07:30-18:00</p>
-    <p>Lördag-söndag 09:00-17:00</p>
-    <p>Kontakt: hej@kafehornet.example • 08-123 456 78</p>
-    <p>© Kafé Hörnet</p>
-  </footer>
 </html>

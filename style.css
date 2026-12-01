@@ -75,6 +75,7 @@ nav a {
   font-weight: bold;
   text-decoration: none;
   color: #b5502b;
+  display: inline-block;
 }
 
 nav a:hover {
@@ -102,6 +103,8 @@ nav a:hover {
 
 header {
   display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   justify-content: space-between;
   align-items: center;
   padding: 12px 24px;
@@ -192,4 +195,27 @@ form {
   .field-pair p {
     flex: 1;
   }
+}
+
+/* Klassen som JavaScript sätter på och tar bort */
+.hidden {
+  display: none;
+}
+
+.menu-button {
+  padding: 12px, 24px;
+  font-size: 1rem;
+  color: #2b2118;
+  background-color: #b5502b;
+  border: 0;
+  border-radius: 8px;
+}
+
+nav {
+  display: none;
+  width: 100%;
+}
+
+.open {
+  display: block;
 }
