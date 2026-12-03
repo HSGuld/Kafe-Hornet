@@ -1,17 +1,17 @@
 /*
-background-color: #fbf7f2;
-text-color: #2b2118;
-accent (knappar, länkar, priser): #b5502b;
-accent mörk (hover): #8f3e20;
-grön (etikett, bekräftelse): #5e7f5a;
-ljus ruta: #f1e8dc;
-kort: vit, 1px ram #e6dccf, hörnradie 12px;
-fel: #c0392b;
-rubriker: Georgia, serif;
-brödtext: system-ui, Helvetica, Arial, 18px, 1.6;
-max innehållsbredd: 1100px, centrerad, 24px marginal i sidled;
-knapp: accentfärg, vit text, 12px, 24px padding, hörnradie 8px;
-brytpunkt mobil: under 700px;
+Bakgrund: #FBF7F2 (varm vit)
+Text: #2B2118 (mörkbrun)
+Accent (knappar, länkar, priser): #B5502B (terrakotta)
+Accent mörk (hover): #8F3E20
+Grön (etiketter, bekräftelse): #5E7F5A
+Ljus ruta: #F1E8DC
+Kort: vit med 1 px ram #E6DCCF, hörnradie 12 px
+Fel: #C0392B
+Rubriker: Georgia, serif
+Brödtext: system-ui / Helvetica / Arial, 18 px, radavstånd 1,6
+Max innehållsbredd: 1100 px, centrerad, 24 px marginal i sidled
+Knapp: accentfärg, vit text, 12 px / 24 px padding, hörnradie 8 px
+Brytpunkt mobil: under 700 px
 */
 
 /* Kafé Hörnet: färger och typsnitt*/
@@ -31,7 +31,8 @@ main {
   max-width: 40rem;
   margin: 32px auto;
   padding: 12px 24px;
-  background-color: #f1e8dc;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
 }
 
 img {
@@ -94,7 +95,7 @@ nav a:hover {
   padding: 12px 24px;
   background-color: #fbf7f2;
   border: 1px solid #e6dccf;
-  border-radius: 12px;
+  border-radius: 8px;
 }
 
 .card h3 {
@@ -104,12 +105,14 @@ nav a:hover {
 header {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
   justify-content: space-between;
   align-items: center;
   padding: 12px 24px;
   color: #2b2118;
-  background-color: #e6dccf;
+  background-color: #f1e8dc;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
 }
 
 footer {
@@ -118,24 +121,18 @@ footer {
   padding: 12px 24px;
   color: #2b2118;
   background-color: #f1e8dc;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
 }
 
 footer div {
   flex: 1;
 }
 
-@media (min-width: 700px) {
-  header,
-  .card-row,
-  footer {
-    flex-direction: row;
-  }
-}
-
 header,
 main,
 footer {
-  max-width: 48rem;
+  max-width: 70rem;
   margin: 32px auto;
 }
 
@@ -144,7 +141,7 @@ footer {
   padding: 12px 24px;
   font-size: 1rem;
   font-weight: bold;
-  color: #ffffff;
+  color: #2b2118;
   text-decoration: none;
   background-color: #b5502b;
   border: 1px solid #e6dccf;
@@ -173,7 +170,7 @@ textarea {
 }
 
 form {
-  max-width: 50rem;
+  max-width: 65rem;
   padding: 12px 24px;
   background-color: #fbf7f2;
   border: 1px solid #e6dccf;
@@ -187,12 +184,14 @@ form {
 }
 
 @media (min-width: 700px) {
+  header,
+  .card-row,
+  footer {
+    flex-direction: row;
+  }
   .field-pair {
     display: flex;
     gap: 24px;
-  }
-
-  .field-pair p {
     flex: 1;
   }
 }
@@ -207,7 +206,7 @@ form {
   font-size: 1rem;
   color: #2b2118;
   background-color: #b5502b;
-  border: 0;
+  border: 1px solid #e6dccf;
   border-radius: 8px;
 }
 
@@ -218,4 +217,21 @@ nav {
 
 .open {
   display: block;
+}
+
+.large-text {
+  font-size: 1.25rem;
+}
+
+.error-message {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.confirmation {
+  max-width: 40rem;
+  padding: 12px, 24px;
+  background-color: #fbf7f2;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
 }

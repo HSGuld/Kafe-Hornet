@@ -8,6 +8,7 @@
   </head>
   <header>
     <p class="site-name">Kafé Hörnet</p>
+    <button class="menu-button" aria-expanded="false">Meny</button>
     <nav>
       <a href="index.html">Start</a>
       <a href="menu.html">Meny</a>
@@ -16,41 +17,51 @@
   </header>
   <body>
     <main>
+      <button class="text-size-button">Stor text</button>
       <h1>Boka bord</h1>
       <p>
         Fyll i formuläret så bekräftar vi via e-post inom en timme under
         öppettid. Sällskap över 8 personer: ring oss.
       </p>
-      <form>
+      <form id="signup-form" novalidate>
         <p>
           <label for="name">Namn</label>
           <input type="text" id="name" required />
         </p>
+        <p class="error-message hidden" id="name-error">
+          Skriv ditt för- & efternamn.
+        </p>
         <p>
           <label for="e-post">E-post</label>
           <input type="text" id="e-post" required />
+        </p>
+        <p class="error-message hidden" id="email-error">
+          Skriv en giltig e-postadress.
         </p>
         <div class="field-pair">
           <p>
             <label for="date">Datum</label>
             <input type="date" id="date" required />
           </p>
+          <p class="error-message hidden" id="count-error">
+            Skriv hur många ni är, från 1 till 8.
+          </p>
           <p>
             <label for="time">Tid</label>
             <input type="time" id="time" required />
           </p>
+          <p>
+            <label for="number">Antal personer</label>
+            <input type="number" id="number" required />
+          </p>
         </div>
-        <p>
-          <label for="number">Antal personer</label>
-          <input type="number" id="number" required />
-        </p>
         <p>
           <label for="description">Meddelande (frivilligt)</label>
           <textarea id="description"></textarea>
         </p>
         <button class="button">Boka</button>
       </form>
-      <h2>Bra att veta</h2>
+      <p class="confirmation hidden" id="confirmation"></p>
       <button class="info-button">Bra att veta</button>
       <div class="info-text hidden">
         <ul>
