@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <header>
-    <p class="site-name">Kafé Hörnet</p>
+    <p class="site-name"><strong>Kafé Hörnet</strong></p>
     <button class="menu-button" aria-expanded="false">Meny</button>
     <nav>
       <a href="index.html">Start</a>
@@ -17,7 +17,9 @@
   </header>
   <body>
     <main>
-      <button class="text-size-button">Stor text</button>
+      <div>
+        <button class="text-size-button">Stor text</button>
+      </div>
       <h1>Boka bord</h1>
       <p>
         Fyll i formuläret så bekräftar vi via e-post inom en timme under
@@ -48,7 +50,16 @@
           </p>
           <p>
             <label for="time">Tid</label>
-            <input type="time" id="time" required />
+            <select name="time" id="time">
+              <option value="9">09:00</option>
+              <option value="10">10:00</option>
+              <option value="11">11:00</option>
+              <option value="12">12:00</option>
+              <option value="13">13:00</option>
+              <option value="14">14:00</option>
+              <option value="15">15:00</option>
+              <option value="16">16:00</option>
+            </select>
           </p>
           <p>
             <label for="number">Antal personer</label>

@@ -31,8 +31,6 @@ main {
   max-width: 40rem;
   margin: 32px auto;
   padding: 12px 24px;
-  border: 1px solid #e6dccf;
-  border-radius: 8px;
 }
 
 img {
@@ -42,10 +40,20 @@ img {
 }
 
 .hero {
-  margin: 32px 0;
+  margin: 32px;
   padding: 12px 24px;
-  background-color: #fbf7f2;
+  background-color: #ffffff;
   border: 1px solid #e6dccf;
+  border-radius: 8px;
+}
+
+.hero-img {
+  aspect-ratio: 4 / 3;
+  border-radius: 8px;
+}
+
+.card-img {
+  aspect-ratio: 3 / 2;
   border-radius: 8px;
 }
 
@@ -58,8 +66,9 @@ h2 {
 
 h1 {
   margin-top: 0;
-  text-align: center;
+  text-align: front;
   font-size: 2.5rem;
+  margin: 20px;
 }
 
 h2 {
@@ -87,19 +96,41 @@ nav a:hover {
 .card-row {
   display: flex;
   gap: 24px;
+  flex-direction: column;
 }
 
 .card {
   flex: 1;
   margin-bottom: 18px;
   padding: 12px 24px;
-  background-color: #fbf7f2;
+  background-color: #ffffff;
   border: 1px solid #e6dccf;
   border-radius: 8px;
 }
 
 .card h3 {
   margin-top: 0;
+}
+
+.site-name {
+  font-family: system-ui, Helvetica, sans-serif;
+  font-size: 25px;
+  line-height: 1.6;
+  color: #2b2118;
+}
+
+.text-size-button {
+  display: inline-block;
+  padding: 2px 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: system-ui, Helvetica, sans-serif;
+  color: #2b2118;
+  text-decoration: none;
+  background-color: #f1e8dc;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+  margin: 20px auto;
 }
 
 header {
@@ -113,6 +144,10 @@ header {
   background-color: #f1e8dc;
   border: 1px solid #e6dccf;
   border-radius: 8px;
+}
+
+.site-name {
+  font-family: Georgia, serif;
 }
 
 footer {
@@ -132,7 +167,7 @@ footer div {
 header,
 main,
 footer {
-  max-width: 70rem;
+  max-width: 1100px;
   margin: 32px auto;
 }
 
@@ -150,6 +185,20 @@ footer {
 
 .button:hover {
   background-color: #8f3e20;
+}
+
+.info-button {
+  display: inline-block;
+  padding: 2px 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: system-ui, Helvetica, sans-serif;
+  color: #2b2118;
+  text-decoration: none;
+  background-color: #f1e8dc;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+  margin: 20px auto;
 }
 
 label {
@@ -173,14 +222,12 @@ form {
   max-width: 65rem;
   padding: 12px 24px;
   background-color: #fbf7f2;
-  border: 1px solid #e6dccf;
-  border-radius: 8px;
 }
 
 .buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 24px;
+  gap: 12px;
 }
 
 @media (min-width: 700px) {
@@ -190,6 +237,7 @@ form {
     flex-direction: row;
   }
   .field-pair {
+    width: 100%;
     display: flex;
     gap: 24px;
     flex: 1;
@@ -202,12 +250,55 @@ form {
 }
 
 .menu-button {
-  padding: 12px, 24px;
+  padding: 12px 24px;
   font-size: 1rem;
+  font-weight: bold;
   color: #2b2118;
   background-color: #b5502b;
   border: 1px solid #e6dccf;
   border-radius: 8px;
+}
+
+.menu-section .vegansk {
+  background-color: #5e7f5a;
+  padding: 2px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.menu-section .vegansk-h3 {
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.menu-section article {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 0.6px solid #000000;
+}
+
+.menu-section article div p {
+  color: #000000;
+  font-weight: 400;
+}
+
+article p:last-child {
+  color: #b5502b;
+  font-weight: bold;
+  padding-bottom: 24px;
+}
+
+.knapp {
+  padding: 12px 24px;
+  font-size: 1rem;
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #e6dccf;
+  border-radius: 100px;
 }
 
 nav {
@@ -216,7 +307,8 @@ nav {
 }
 
 .open {
-  display: block;
+  display: flex;
+  justify-content: end;
 }
 
 .large-text {
@@ -230,7 +322,7 @@ nav {
 
 .confirmation {
   max-width: 40rem;
-  padding: 12px, 24px;
+  padding: 12px 24px;
   background-color: #fbf7f2;
   border: 1px solid #e6dccf;
   border-radius: 8px;

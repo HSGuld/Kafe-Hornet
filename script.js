@@ -77,3 +77,8 @@ if (form) {
     }
   });
 }
+
+const alltButton = document.querySelector(".allt-button");
+const kaffeButton = document.querySelector(".kaffe-button");
+const bakatButton = document.querySelector(".bakat-button");
+const lunchButton = document.querySelector(".lunch-button");
