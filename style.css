@@ -311,7 +311,8 @@ article p:last-child {
   border-radius: 100px;
 }
 
-.knapp:hover {
+.knapp:hover,
+.knapp.selected {
   background-color: #ffffff;
   color: #000000;
   border: 1px solid #000000;
