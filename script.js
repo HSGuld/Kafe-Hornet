@@ -104,9 +104,16 @@ if (alltButton) {
     kaffeSection.classList.add("hidden");
     bakatSection.classList.add("hidden");
     lunchSection.classList.add("hidden");
+
+    alltButton.classList.remove("selected");
+    kaffeButton.classList.remove("selected");
+    bakatButton.classList.remove("selected");
+    lunchButton.classList.remove("selected");
   }
 
   alltButton.addEventListener("click", function () {
+    hideAll();
+    alltButton.classList.add("selected");
     kaffeSection.classList.remove("hidden");
     bakatSection.classList.remove("hidden");
     lunchSection.classList.remove("hidden");
@@ -115,15 +122,18 @@ if (alltButton) {
   kaffeButton.addEventListener("click", function () {
     hideAll();
     kaffeSection.classList.remove("hidden");
+    kaffeButton.classList.add("selected");
   });
 
   bakatButton.addEventListener("click", function () {
     hideAll();
     bakatSection.classList.remove("hidden");
+    bakatButton.classList.add("selected");
   });
 
   lunchButton.addEventListener("click", function () {
     hideAll();
     lunchSection.classList.remove("hidden");
+    lunchButton.classList.add("selected");
   });
 }
