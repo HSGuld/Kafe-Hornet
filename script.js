@@ -79,7 +79,9 @@ if (form) {
       confirmation.textContent =
         "Tack " +
         nameInput.value.trim() +
-        "! Ditt bord är bokat! Du får strax en bekräftelse till " +
+        "! Ditt bord är bokat den " +
+        dateInput.value +
+        "! Du får strax en bekräftelse till " +
         emailInput.value +
         ".";
       confirmation.classList.remove("hidden");
